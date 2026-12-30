@@ -1,0 +1,753 @@
+text,type,priority
+people are trapped inside a burning building near the market,Fire,Critical
+people are trapped inside a burning building at the school,Fire,Critical
+people are trapped inside a burning building on the main road,Fire,Critical
+people are trapped inside a burning building in our street,Fire,Critical
+people are trapped inside a burning building near the hospital,Fire,Critical
+people are trapped inside a burning building at the bus stop,Fire,Critical
+people are trapped inside a burning building in the office building,Fire,Critical
+people are trapped inside a burning building near my house,Fire,Critical
+huge fire spreading fast and a child is inside near the market,Fire,Critical
+huge fire spreading fast and a child is inside at the school,Fire,Critical
+huge fire spreading fast and a child is inside on the main road,Fire,Critical
+huge fire spreading fast and a child is inside in our street,Fire,Critical
+huge fire spreading fast and a child is inside near the hospital,Fire,Critical
+huge fire spreading fast and a child is inside at the bus stop,Fire,Critical
+huge fire spreading fast and a child is inside in the office building,Fire,Critical
+huge fire spreading fast and a child is inside near my house,Fire,Critical
+gas cylinder explosion and flames everywhere near the market,Fire,Critical
+gas cylinder explosion and flames everywhere at the school,Fire,Critical
+gas cylinder explosion and flames everywhere on the main road,Fire,Critical
+gas cylinder explosion and flames everywhere in our street,Fire,Critical
+gas cylinder explosion and flames everywhere near the hospital,Fire,Critical
+gas cylinder explosion and flames everywhere at the bus stop,Fire,Critical
+gas cylinder explosion and flames everywhere in the office building,Fire,Critical
+gas cylinder explosion and flames everywhere near my house,Fire,Critical
+factory on fire with workers stuck inside near the market,Fire,Critical
+factory on fire with workers stuck inside at the school,Fire,Critical
+factory on fire with workers stuck inside on the main road,Fire,Critical
+factory on fire with workers stuck inside in our street,Fire,Critical
+factory on fire with workers stuck inside near the hospital,Fire,Critical
+factory on fire with workers stuck inside at the bus stop,Fire,Critical
+factory on fire with workers stuck inside in the office building,Fire,Critical
+factory on fire with workers stuck inside near my house,Fire,Critical
+a house is on fire near the market,Fire,High
+a house is on fire at the school,Fire,High
+a house is on fire on the main road,Fire,High
+a house is on fire in our street,Fire,High
+a house is on fire near the hospital,Fire,High
+a house is on fire at the bus stop,Fire,High
+a house is on fire in the office building,Fire,High
+a house is on fire near my house,Fire,High
+flames coming out of a shop near the market,Fire,High
+flames coming out of a shop at the school,Fire,High
+flames coming out of a shop on the main road,Fire,High
+flames coming out of a shop in our street,Fire,High
+flames coming out of a shop near the hospital,Fire,High
+flames coming out of a shop at the bus stop,Fire,High
+flames coming out of a shop in the office building,Fire,High
+flames coming out of a shop near my house,Fire,High
+electrical fire with thick smoke near the market,Fire,High
+electrical fire with thick smoke at the school,Fire,High
+electrical fire with thick smoke on the main road,Fire,High
+electrical fire with thick smoke in our street,Fire,High
+electrical fire with thick smoke near the hospital,Fire,High
+electrical fire with thick smoke at the bus stop,Fire,High
+electrical fire with thick smoke in the office building,Fire,High
+electrical fire with thick smoke near my house,Fire,High
+a car is burning near the market,Fire,High
+a car is burning at the school,Fire,High
+a car is burning on the main road,Fire,High
+a car is burning in our street,Fire,High
+a car is burning near the hospital,Fire,High
+a car is burning at the bus stop,Fire,High
+a car is burning in the office building,Fire,High
+a car is burning near my house,Fire,High
+kitchen caught fire and the room is full of smoke near the market,Fire,High
+kitchen caught fire and the room is full of smoke at the school,Fire,High
+kitchen caught fire and the room is full of smoke on the main road,Fire,High
+kitchen caught fire and the room is full of smoke in our street,Fire,High
+kitchen caught fire and the room is full of smoke near the hospital,Fire,High
+kitchen caught fire and the room is full of smoke at the bus stop,Fire,High
+kitchen caught fire and the room is full of smoke in the office building,Fire,High
+kitchen caught fire and the room is full of smoke near my house,Fire,High
+our home is on fire near the market,Fire,High
+our home is on fire at the school,Fire,High
+our home is on fire on the main road,Fire,High
+our home is on fire in our street,Fire,High
+our home is on fire near the hospital,Fire,High
+our home is on fire at the bus stop,Fire,High
+our home is on fire in the office building,Fire,High
+our home is on fire near my house,Fire,High
+smoke coming from an electric pole near the market,Fire,Medium
+smoke coming from an electric pole at the school,Fire,Medium
+smoke coming from an electric pole on the main road,Fire,Medium
+smoke coming from an electric pole in our street,Fire,Medium
+smoke coming from an electric pole near the hospital,Fire,Medium
+smoke coming from an electric pole at the bus stop,Fire,Medium
+smoke coming from an electric pole in the office building,Fire,Medium
+smoke coming from an electric pole near my house,Fire,Medium
+small fire in a kitchen near the market,Fire,Medium
+small fire in a kitchen at the school,Fire,Medium
+small fire in a kitchen on the main road,Fire,Medium
+small fire in a kitchen in our street,Fire,Medium
+small fire in a kitchen near the hospital,Fire,Medium
+small fire in a kitchen at the bus stop,Fire,Medium
+small fire in a kitchen in the office building,Fire,Medium
+small fire in a kitchen near my house,Fire,Medium
+garbage is burning and smoke is spreading near the market,Fire,Medium
+garbage is burning and smoke is spreading at the school,Fire,Medium
+garbage is burning and smoke is spreading on the main road,Fire,Medium
+garbage is burning and smoke is spreading in our street,Fire,Medium
+garbage is burning and smoke is spreading near the hospital,Fire,Medium
+garbage is burning and smoke is spreading at the bus stop,Fire,Medium
+garbage is burning and smoke is spreading in the office building,Fire,Medium
+garbage is burning and smoke is spreading near my house,Fire,Medium
+sparks and burning smell from a transformer near the market,Fire,Medium
+sparks and burning smell from a transformer at the school,Fire,Medium
+sparks and burning smell from a transformer on the main road,Fire,Medium
+sparks and burning smell from a transformer in our street,Fire,Medium
+sparks and burning smell from a transformer near the hospital,Fire,Medium
+sparks and burning smell from a transformer at the bus stop,Fire,Medium
+sparks and burning smell from a transformer in the office building,Fire,Medium
+sparks and burning smell from a transformer near my house,Fire,Medium
+small pile of leaves burning near the market,Fire,Low
+small pile of leaves burning at the school,Fire,Low
+small pile of leaves burning on the main road,Fire,Low
+small pile of leaves burning in our street,Fire,Low
+small pile of leaves burning near the hospital,Fire,Low
+small pile of leaves burning at the bus stop,Fire,Low
+small pile of leaves burning in the office building,Fire,Low
+small pile of leaves burning near my house,Fire,Low
+little smoke from dry grass near the market,Fire,Low
+little smoke from dry grass at the school,Fire,Low
+little smoke from dry grass on the main road,Fire,Low
+little smoke from dry grass in our street,Fire,Low
+little smoke from dry grass near the hospital,Fire,Low
+little smoke from dry grass at the bus stop,Fire,Low
+little smoke from dry grass in the office building,Fire,Low
+little smoke from dry grass near my house,Fire,Low
+fire is already out please check near the market,Fire,Low
+fire is already out please check at the school,Fire,Low
+fire is already out please check on the main road,Fire,Low
+fire is already out please check in our street,Fire,Low
+fire is already out please check near the hospital,Fire,Low
+fire is already out please check at the bus stop,Fire,Low
+fire is already out please check in the office building,Fire,Low
+fire is already out please check near my house,Fire,Low
+burnt wire but no flames now near the market,Fire,Low
+burnt wire but no flames now at the school,Fire,Low
+burnt wire but no flames now on the main road,Fire,Low
+burnt wire but no flames now in our street,Fire,Low
+burnt wire but no flames now near the hospital,Fire,Low
+burnt wire but no flames now at the bus stop,Fire,Low
+burnt wire but no flames now in the office building,Fire,Low
+burnt wire but no flames now near my house,Fire,Low
+a man is not breathing near the market,Medical,Critical
+a man is not breathing at the school,Medical,Critical
+a man is not breathing on the main road,Medical,Critical
+a man is not breathing in our street,Medical,Critical
+a man is not breathing near the hospital,Medical,Critical
+a man is not breathing at the bus stop,Medical,Critical
+a man is not breathing in the office building,Medical,Critical
+a man is not breathing near my house,Medical,Critical
+person is unconscious after a heart attack near the market,Medical,Critical
+person is unconscious after a heart attack at the school,Medical,Critical
+person is unconscious after a heart attack on the main road,Medical,Critical
+person is unconscious after a heart attack in our street,Medical,Critical
+person is unconscious after a heart attack near the hospital,Medical,Critical
+person is unconscious after a heart attack at the bus stop,Medical,Critical
+person is unconscious after a heart attack in the office building,Medical,Critical
+person is unconscious after a heart attack near my house,Medical,Critical
+grandmother fainted and is unconscious near the market,Medical,Critical
+grandmother fainted and is unconscious at the school,Medical,Critical
+grandmother fainted and is unconscious on the main road,Medical,Critical
+grandmother fainted and is unconscious in our street,Medical,Critical
+grandmother fainted and is unconscious near the hospital,Medical,Critical
+grandmother fainted and is unconscious at the bus stop,Medical,Critical
+grandmother fainted and is unconscious in the office building,Medical,Critical
+grandmother fainted and is unconscious near my house,Medical,Critical
+heavy bleeding and patient not responding near the market,Medical,Critical
+heavy bleeding and patient not responding at the school,Medical,Critical
+heavy bleeding and patient not responding on the main road,Medical,Critical
+heavy bleeding and patient not responding in our street,Medical,Critical
+heavy bleeding and patient not responding near the hospital,Medical,Critical
+heavy bleeding and patient not responding at the bus stop,Medical,Critical
+heavy bleeding and patient not responding in the office building,Medical,Critical
+heavy bleeding and patient not responding near my house,Medical,Critical
+child is choking and turning blue near the market,Medical,Critical
+child is choking and turning blue at the school,Medical,Critical
+child is choking and turning blue on the main road,Medical,Critical
+child is choking and turning blue in our street,Medical,Critical
+child is choking and turning blue near the hospital,Medical,Critical
+child is choking and turning blue at the bus stop,Medical,Critical
+child is choking and turning blue in the office building,Medical,Critical
+child is choking and turning blue near my house,Medical,Critical
+severe chest pain and sweating near the market,Medical,High
+severe chest pain and sweating at the school,Medical,High
+severe chest pain and sweating on the main road,Medical,High
+severe chest pain and sweating in our street,Medical,High
+severe chest pain and sweating near the hospital,Medical,High
+severe chest pain and sweating at the bus stop,Medical,High
+severe chest pain and sweating in the office building,Medical,High
+severe chest pain and sweating near my house,Medical,High
+woman in labour needs ambulance near the market,Medical,High
+woman in labour needs ambulance at the school,Medical,High
+woman in labour needs ambulance on the main road,Medical,High
+woman in labour needs ambulance in our street,Medical,High
+woman in labour needs ambulance near the hospital,Medical,High
+woman in labour needs ambulance at the bus stop,Medical,High
+woman in labour needs ambulance in the office building,Medical,High
+woman in labour needs ambulance near my house,Medical,High
+old man fell and has a broken leg near the market,Medical,High
+old man fell and has a broken leg at the school,Medical,High
+old man fell and has a broken leg on the main road,Medical,High
+old man fell and has a broken leg in our street,Medical,High
+old man fell and has a broken leg near the hospital,Medical,High
+old man fell and has a broken leg at the bus stop,Medical,High
+old man fell and has a broken leg in the office building,Medical,High
+old man fell and has a broken leg near my house,Medical,High
+patient having difficulty breathing near the market,Medical,High
+patient having difficulty breathing at the school,Medical,High
+patient having difficulty breathing on the main road,Medical,High
+patient having difficulty breathing in our street,Medical,High
+patient having difficulty breathing near the hospital,Medical,High
+patient having difficulty breathing at the bus stop,Medical,High
+patient having difficulty breathing in the office building,Medical,High
+patient having difficulty breathing near my house,Medical,High
+high fever and vomiting since morning near the market,Medical,Medium
+high fever and vomiting since morning at the school,Medical,Medium
+high fever and vomiting since morning on the main road,Medical,Medium
+high fever and vomiting since morning in our street,Medical,Medium
+high fever and vomiting since morning near the hospital,Medical,Medium
+high fever and vomiting since morning at the bus stop,Medical,Medium
+high fever and vomiting since morning in the office building,Medical,Medium
+high fever and vomiting since morning near my house,Medical,Medium
+person feeling dizzy and weak near the market,Medical,Medium
+person feeling dizzy and weak at the school,Medical,Medium
+person feeling dizzy and weak on the main road,Medical,Medium
+person feeling dizzy and weak in our street,Medical,Medium
+person feeling dizzy and weak near the hospital,Medical,Medium
+person feeling dizzy and weak at the bus stop,Medical,Medium
+person feeling dizzy and weak in the office building,Medical,Medium
+person feeling dizzy and weak near my house,Medical,Medium
+deep cut on the hand near the market,Medical,Medium
+deep cut on the hand at the school,Medical,Medium
+deep cut on the hand on the main road,Medical,Medium
+deep cut on the hand in our street,Medical,Medium
+deep cut on the hand near the hospital,Medical,Medium
+deep cut on the hand at the bus stop,Medical,Medium
+deep cut on the hand in the office building,Medical,Medium
+deep cut on the hand near my house,Medical,Medium
+slipped and cut his head near the market,Medical,Medium
+slipped and cut his head at the school,Medical,Medium
+slipped and cut his head on the main road,Medical,Medium
+slipped and cut his head in our street,Medical,Medium
+slipped and cut his head near the hospital,Medical,Medium
+slipped and cut his head at the bus stop,Medical,Medium
+slipped and cut his head in the office building,Medical,Medium
+slipped and cut his head near my house,Medical,Medium
+food poisoning with stomach pain near the market,Medical,Medium
+food poisoning with stomach pain at the school,Medical,Medium
+food poisoning with stomach pain on the main road,Medical,Medium
+food poisoning with stomach pain in our street,Medical,Medium
+food poisoning with stomach pain near the hospital,Medical,Medium
+food poisoning with stomach pain at the bus stop,Medical,Medium
+food poisoning with stomach pain in the office building,Medical,Medium
+food poisoning with stomach pain near my house,Medical,Medium
+mild headache need advice near the market,Medical,Low
+mild headache need advice at the school,Medical,Low
+mild headache need advice on the main road,Medical,Low
+mild headache need advice in our street,Medical,Low
+mild headache need advice near the hospital,Medical,Low
+mild headache need advice at the bus stop,Medical,Low
+mild headache need advice in the office building,Medical,Low
+mild headache need advice near my house,Medical,Low
+small scratch on the knee near the market,Medical,Low
+small scratch on the knee at the school,Medical,Low
+small scratch on the knee on the main road,Medical,Low
+small scratch on the knee in our street,Medical,Low
+small scratch on the knee near the hospital,Medical,Low
+small scratch on the knee at the bus stop,Medical,Low
+small scratch on the knee in the office building,Medical,Low
+small scratch on the knee near my house,Medical,Low
+need transport for a routine checkup near the market,Medical,Low
+need transport for a routine checkup at the school,Medical,Low
+need transport for a routine checkup on the main road,Medical,Low
+need transport for a routine checkup in our street,Medical,Low
+need transport for a routine checkup near the hospital,Medical,Low
+need transport for a routine checkup at the bus stop,Medical,Low
+need transport for a routine checkup in the office building,Medical,Low
+need transport for a routine checkup near my house,Medical,Low
+slight cold and cough near the market,Medical,Low
+slight cold and cough at the school,Medical,Low
+slight cold and cough on the main road,Medical,Low
+slight cold and cough in our street,Medical,Low
+slight cold and cough near the hospital,Medical,Low
+slight cold and cough at the bus stop,Medical,Low
+slight cold and cough in the office building,Medical,Low
+slight cold and cough near my house,Medical,Low
+truck crash and driver is trapped near the market,Road Accident,Critical
+truck crash and driver is trapped at the school,Road Accident,Critical
+truck crash and driver is trapped on the main road,Road Accident,Critical
+truck crash and driver is trapped in our street,Road Accident,Critical
+truck crash and driver is trapped near the hospital,Road Accident,Critical
+truck crash and driver is trapped at the bus stop,Road Accident,Critical
+truck crash and driver is trapped in the office building,Road Accident,Critical
+truck crash and driver is trapped near my house,Road Accident,Critical
+bus overturned with many injured people near the market,Road Accident,Critical
+bus overturned with many injured people at the school,Road Accident,Critical
+bus overturned with many injured people on the main road,Road Accident,Critical
+bus overturned with many injured people in our street,Road Accident,Critical
+bus overturned with many injured people near the hospital,Road Accident,Critical
+bus overturned with many injured people at the bus stop,Road Accident,Critical
+bus overturned with many injured people in the office building,Road Accident,Critical
+bus overturned with many injured people near my house,Road Accident,Critical
+biker hit by car and unconscious near the market,Road Accident,Critical
+biker hit by car and unconscious at the school,Road Accident,Critical
+biker hit by car and unconscious on the main road,Road Accident,Critical
+biker hit by car and unconscious in our street,Road Accident,Critical
+biker hit by car and unconscious near the hospital,Road Accident,Critical
+biker hit by car and unconscious at the bus stop,Road Accident,Critical
+biker hit by car and unconscious in the office building,Road Accident,Critical
+biker hit by car and unconscious near my house,Road Accident,Critical
+two cars collided and people are bleeding heavily near the market,Road Accident,Critical
+two cars collided and people are bleeding heavily at the school,Road Accident,Critical
+two cars collided and people are bleeding heavily on the main road,Road Accident,Critical
+two cars collided and people are bleeding heavily in our street,Road Accident,Critical
+two cars collided and people are bleeding heavily near the hospital,Road Accident,Critical
+two cars collided and people are bleeding heavily at the bus stop,Road Accident,Critical
+two cars collided and people are bleeding heavily in the office building,Road Accident,Critical
+two cars collided and people are bleeding heavily near my house,Road Accident,Critical
+car accident with injured passengers near the market,Road Accident,High
+car accident with injured passengers at the school,Road Accident,High
+car accident with injured passengers on the main road,Road Accident,High
+car accident with injured passengers in our street,Road Accident,High
+car accident with injured passengers near the hospital,Road Accident,High
+car accident with injured passengers at the bus stop,Road Accident,High
+car accident with injured passengers in the office building,Road Accident,High
+car accident with injured passengers near my house,Road Accident,High
+motorcycle crash and rider has a broken arm near the market,Road Accident,High
+motorcycle crash and rider has a broken arm at the school,Road Accident,High
+motorcycle crash and rider has a broken arm on the main road,Road Accident,High
+motorcycle crash and rider has a broken arm in our street,Road Accident,High
+motorcycle crash and rider has a broken arm near the hospital,Road Accident,High
+motorcycle crash and rider has a broken arm at the bus stop,Road Accident,High
+motorcycle crash and rider has a broken arm in the office building,Road Accident,High
+motorcycle crash and rider has a broken arm near my house,Road Accident,High
+vehicle hit a pedestrian near the market,Road Accident,High
+vehicle hit a pedestrian at the school,Road Accident,High
+vehicle hit a pedestrian on the main road,Road Accident,High
+vehicle hit a pedestrian in our street,Road Accident,High
+vehicle hit a pedestrian near the hospital,Road Accident,High
+vehicle hit a pedestrian at the bus stop,Road Accident,High
+vehicle hit a pedestrian in the office building,Road Accident,High
+vehicle hit a pedestrian near my house,Road Accident,High
+jeep rammed into a motorcycle near the market,Road Accident,High
+jeep rammed into a motorcycle at the school,Road Accident,High
+jeep rammed into a motorcycle on the main road,Road Accident,High
+jeep rammed into a motorcycle in our street,Road Accident,High
+jeep rammed into a motorcycle near the hospital,Road Accident,High
+jeep rammed into a motorcycle at the bus stop,Road Accident,High
+jeep rammed into a motorcycle in the office building,Road Accident,High
+jeep rammed into a motorcycle near my house,Road Accident,High
+bikes crashed and the rider is hurt near the market,Road Accident,High
+bikes crashed and the rider is hurt at the school,Road Accident,High
+bikes crashed and the rider is hurt on the main road,Road Accident,High
+bikes crashed and the rider is hurt in our street,Road Accident,High
+bikes crashed and the rider is hurt near the hospital,Road Accident,High
+bikes crashed and the rider is hurt at the bus stop,Road Accident,High
+bikes crashed and the rider is hurt in the office building,Road Accident,High
+bikes crashed and the rider is hurt near my house,Road Accident,High
+people are injured in a crash near the market,Road Accident,High
+people are injured in a crash at the school,Road Accident,High
+people are injured in a crash on the main road,Road Accident,High
+people are injured in a crash in our street,Road Accident,High
+people are injured in a crash near the hospital,Road Accident,High
+people are injured in a crash at the bus stop,Road Accident,High
+people are injured in a crash in the office building,Road Accident,High
+people are injured in a crash near my house,Road Accident,High
+van overturned on the highway near the market,Road Accident,High
+van overturned on the highway at the school,Road Accident,High
+van overturned on the highway on the main road,Road Accident,High
+van overturned on the highway in our street,Road Accident,High
+van overturned on the highway near the hospital,Road Accident,High
+van overturned on the highway at the bus stop,Road Accident,High
+van overturned on the highway in the office building,Road Accident,High
+van overturned on the highway near my house,Road Accident,High
+two cars collided and road is blocked near the market,Road Accident,Medium
+two cars collided and road is blocked at the school,Road Accident,Medium
+two cars collided and road is blocked on the main road,Road Accident,Medium
+two cars collided and road is blocked in our street,Road Accident,Medium
+two cars collided and road is blocked near the hospital,Road Accident,Medium
+two cars collided and road is blocked at the bus stop,Road Accident,Medium
+two cars collided and road is blocked in the office building,Road Accident,Medium
+two cars collided and road is blocked near my house,Road Accident,Medium
+rickshaw accident with minor injuries near the market,Road Accident,Medium
+rickshaw accident with minor injuries at the school,Road Accident,Medium
+rickshaw accident with minor injuries on the main road,Road Accident,Medium
+rickshaw accident with minor injuries in our street,Road Accident,Medium
+rickshaw accident with minor injuries near the hospital,Road Accident,Medium
+rickshaw accident with minor injuries at the bus stop,Road Accident,Medium
+rickshaw accident with minor injuries in the office building,Road Accident,Medium
+rickshaw accident with minor injuries near my house,Road Accident,Medium
+bike slipped and rider has bruises near the market,Road Accident,Medium
+bike slipped and rider has bruises at the school,Road Accident,Medium
+bike slipped and rider has bruises on the main road,Road Accident,Medium
+bike slipped and rider has bruises in our street,Road Accident,Medium
+bike slipped and rider has bruises near the hospital,Road Accident,Medium
+bike slipped and rider has bruises at the bus stop,Road Accident,Medium
+bike slipped and rider has bruises in the office building,Road Accident,Medium
+bike slipped and rider has bruises near my house,Road Accident,Medium
+broken down truck blocking traffic after a crash near the market,Road Accident,Medium
+broken down truck blocking traffic after a crash at the school,Road Accident,Medium
+broken down truck blocking traffic after a crash on the main road,Road Accident,Medium
+broken down truck blocking traffic after a crash in our street,Road Accident,Medium
+broken down truck blocking traffic after a crash near the hospital,Road Accident,Medium
+broken down truck blocking traffic after a crash at the bus stop,Road Accident,Medium
+broken down truck blocking traffic after a crash in the office building,Road Accident,Medium
+broken down truck blocking traffic after a crash near my house,Road Accident,Medium
+minor scratch on car after accident near the market,Road Accident,Low
+minor scratch on car after accident at the school,Road Accident,Low
+minor scratch on car after accident on the main road,Road Accident,Low
+minor scratch on car after accident in our street,Road Accident,Low
+minor scratch on car after accident near the hospital,Road Accident,Low
+minor scratch on car after accident at the bus stop,Road Accident,Low
+minor scratch on car after accident in the office building,Road Accident,Low
+minor scratch on car after accident near my house,Road Accident,Low
+small bumper damage no one hurt near the market,Road Accident,Low
+small bumper damage no one hurt at the school,Road Accident,Low
+small bumper damage no one hurt on the main road,Road Accident,Low
+small bumper damage no one hurt in our street,Road Accident,Low
+small bumper damage no one hurt near the hospital,Road Accident,Low
+small bumper damage no one hurt at the bus stop,Road Accident,Low
+small bumper damage no one hurt in the office building,Road Accident,Low
+small bumper damage no one hurt near my house,Road Accident,Low
+parked car was touched by a bike near the market,Road Accident,Low
+parked car was touched by a bike at the school,Road Accident,Low
+parked car was touched by a bike on the main road,Road Accident,Low
+parked car was touched by a bike in our street,Road Accident,Low
+parked car was touched by a bike near the hospital,Road Accident,Low
+parked car was touched by a bike at the bus stop,Road Accident,Low
+parked car was touched by a bike in the office building,Road Accident,Low
+parked car was touched by a bike near my house,Road Accident,Low
+side mirror broken in traffic near the market,Road Accident,Low
+side mirror broken in traffic at the school,Road Accident,Low
+side mirror broken in traffic on the main road,Road Accident,Low
+side mirror broken in traffic in our street,Road Accident,Low
+side mirror broken in traffic near the hospital,Road Accident,Low
+side mirror broken in traffic at the bus stop,Road Accident,Low
+side mirror broken in traffic in the office building,Road Accident,Low
+side mirror broken in traffic near my house,Road Accident,Low
+people drowning in flood water near the market,Flood,Critical
+people drowning in flood water at the school,Flood,Critical
+people drowning in flood water on the main road,Flood,Critical
+people drowning in flood water in our street,Flood,Critical
+people drowning in flood water near the hospital,Flood,Critical
+people drowning in flood water at the bus stop,Flood,Critical
+people drowning in flood water in the office building,Flood,Critical
+people drowning in flood water near my house,Flood,Critical
+child fell into the canal and is drowning near the market,Flood,Critical
+child fell into the canal and is drowning at the school,Flood,Critical
+child fell into the canal and is drowning on the main road,Flood,Critical
+child fell into the canal and is drowning in our street,Flood,Critical
+child fell into the canal and is drowning near the hospital,Flood,Critical
+child fell into the canal and is drowning at the bus stop,Flood,Critical
+child fell into the canal and is drowning in the office building,Flood,Critical
+child fell into the canal and is drowning near my house,Flood,Critical
+family trapped on the roof as water rises near the market,Flood,Critical
+family trapped on the roof as water rises at the school,Flood,Critical
+family trapped on the roof as water rises on the main road,Flood,Critical
+family trapped on the roof as water rises in our street,Flood,Critical
+family trapped on the roof as water rises near the hospital,Flood,Critical
+family trapped on the roof as water rises at the bus stop,Flood,Critical
+family trapped on the roof as water rises in the office building,Flood,Critical
+family trapped on the roof as water rises near my house,Flood,Critical
+car swept away by water with people inside near the market,Flood,Critical
+car swept away by water with people inside at the school,Flood,Critical
+car swept away by water with people inside on the main road,Flood,Critical
+car swept away by water with people inside in our street,Flood,Critical
+car swept away by water with people inside near the hospital,Flood,Critical
+car swept away by water with people inside at the bus stop,Flood,Critical
+car swept away by water with people inside in the office building,Flood,Critical
+car swept away by water with people inside near my house,Flood,Critical
+house collapsed due to flood and people buried near the market,Flood,Critical
+house collapsed due to flood and people buried at the school,Flood,Critical
+house collapsed due to flood and people buried on the main road,Flood,Critical
+house collapsed due to flood and people buried in our street,Flood,Critical
+house collapsed due to flood and people buried near the hospital,Flood,Critical
+house collapsed due to flood and people buried at the bus stop,Flood,Critical
+house collapsed due to flood and people buried in the office building,Flood,Critical
+house collapsed due to flood and people buried near my house,Flood,Critical
+flood water entering houses near the market,Flood,High
+flood water entering houses at the school,Flood,High
+flood water entering houses on the main road,Flood,High
+flood water entering houses in our street,Flood,High
+flood water entering houses near the hospital,Flood,High
+flood water entering houses at the bus stop,Flood,High
+flood water entering houses in the office building,Flood,High
+flood water entering houses near my house,Flood,High
+water level rising very fast near the market,Flood,High
+water level rising very fast at the school,Flood,High
+water level rising very fast on the main road,Flood,High
+water level rising very fast in our street,Flood,High
+water level rising very fast near the hospital,Flood,High
+water level rising very fast at the bus stop,Flood,High
+water level rising very fast in the office building,Flood,High
+water level rising very fast near my house,Flood,High
+rain water is coming inside our home near the market,Flood,High
+rain water is coming inside our home at the school,Flood,High
+rain water is coming inside our home on the main road,Flood,High
+rain water is coming inside our home in our street,Flood,High
+rain water is coming inside our home near the hospital,Flood,High
+rain water is coming inside our home at the bus stop,Flood,High
+rain water is coming inside our home in the office building,Flood,High
+rain water is coming inside our home near my house,Flood,High
+elderly people stuck in flooded area near the market,Flood,High
+elderly people stuck in flooded area at the school,Flood,High
+elderly people stuck in flooded area on the main road,Flood,High
+elderly people stuck in flooded area in our street,Flood,High
+elderly people stuck in flooded area near the hospital,Flood,High
+elderly people stuck in flooded area at the bus stop,Flood,High
+elderly people stuck in flooded area in the office building,Flood,High
+elderly people stuck in flooded area near my house,Flood,High
+canal wall broken and water flowing into homes near the market,Flood,High
+canal wall broken and water flowing into homes at the school,Flood,High
+canal wall broken and water flowing into homes on the main road,Flood,High
+canal wall broken and water flowing into homes in our street,Flood,High
+canal wall broken and water flowing into homes near the hospital,Flood,High
+canal wall broken and water flowing into homes at the bus stop,Flood,High
+canal wall broken and water flowing into homes in the office building,Flood,High
+canal wall broken and water flowing into homes near my house,Flood,High
+road is flooded and vehicles are stuck near the market,Flood,Medium
+road is flooded and vehicles are stuck at the school,Flood,Medium
+road is flooded and vehicles are stuck on the main road,Flood,Medium
+road is flooded and vehicles are stuck in our street,Flood,Medium
+road is flooded and vehicles are stuck near the hospital,Flood,Medium
+road is flooded and vehicles are stuck at the bus stop,Flood,Medium
+road is flooded and vehicles are stuck in the office building,Flood,Medium
+road is flooded and vehicles are stuck near my house,Flood,Medium
+rain water standing in basement near the market,Flood,Medium
+rain water standing in basement at the school,Flood,Medium
+rain water standing in basement on the main road,Flood,Medium
+rain water standing in basement in our street,Flood,Medium
+rain water standing in basement near the hospital,Flood,Medium
+rain water standing in basement at the bus stop,Flood,Medium
+rain water standing in basement in the office building,Flood,Medium
+rain water standing in basement near my house,Flood,Medium
+drain overflowing into the street near the market,Flood,Medium
+drain overflowing into the street at the school,Flood,Medium
+drain overflowing into the street on the main road,Flood,Medium
+drain overflowing into the street in our street,Flood,Medium
+drain overflowing into the street near the hospital,Flood,Medium
+drain overflowing into the street at the bus stop,Flood,Medium
+drain overflowing into the street in the office building,Flood,Medium
+drain overflowing into the street near my house,Flood,Medium
+water logging near electric wires near the market,Flood,Medium
+water logging near electric wires at the school,Flood,Medium
+water logging near electric wires on the main road,Flood,Medium
+water logging near electric wires in our street,Flood,Medium
+water logging near electric wires near the hospital,Flood,Medium
+water logging near electric wires at the bus stop,Flood,Medium
+water logging near electric wires in the office building,Flood,Medium
+water logging near electric wires near my house,Flood,Medium
+some rain water in the lane near the market,Flood,Low
+some rain water in the lane at the school,Flood,Low
+some rain water in the lane on the main road,Flood,Low
+some rain water in the lane in our street,Flood,Low
+some rain water in the lane near the hospital,Flood,Low
+some rain water in the lane at the bus stop,Flood,Low
+some rain water in the lane in the office building,Flood,Low
+some rain water in the lane near my house,Flood,Low
+drain is slow and needs cleaning near the market,Flood,Low
+drain is slow and needs cleaning at the school,Flood,Low
+drain is slow and needs cleaning on the main road,Flood,Low
+drain is slow and needs cleaning in our street,Flood,Low
+drain is slow and needs cleaning near the hospital,Flood,Low
+drain is slow and needs cleaning at the bus stop,Flood,Low
+drain is slow and needs cleaning in the office building,Flood,Low
+drain is slow and needs cleaning near my house,Flood,Low
+small puddle after rain near the market,Flood,Low
+small puddle after rain at the school,Flood,Low
+small puddle after rain on the main road,Flood,Low
+small puddle after rain in our street,Flood,Low
+small puddle after rain near the hospital,Flood,Low
+small puddle after rain at the bus stop,Flood,Low
+small puddle after rain in the office building,Flood,Low
+small puddle after rain near my house,Flood,Low
+leaking water pipe on the road near the market,Flood,Low
+leaking water pipe on the road at the school,Flood,Low
+leaking water pipe on the road on the main road,Flood,Low
+leaking water pipe on the road in our street,Flood,Low
+leaking water pipe on the road near the hospital,Flood,Low
+leaking water pipe on the road at the bus stop,Flood,Low
+leaking water pipe on the road in the office building,Flood,Low
+leaking water pipe on the road near my house,Flood,Low
+man with a gun is shooting near the market,Crime,Critical
+man with a gun is shooting at the school,Crime,Critical
+man with a gun is shooting on the main road,Crime,Critical
+man with a gun is shooting in our street,Crime,Critical
+man with a gun is shooting near the hospital,Crime,Critical
+man with a gun is shooting at the bus stop,Crime,Critical
+man with a gun is shooting in the office building,Crime,Critical
+man with a gun is shooting near my house,Crime,Critical
+armed robbery going on with hostages near the market,Crime,Critical
+armed robbery going on with hostages at the school,Crime,Critical
+armed robbery going on with hostages on the main road,Crime,Critical
+armed robbery going on with hostages in our street,Crime,Critical
+armed robbery going on with hostages near the hospital,Crime,Critical
+armed robbery going on with hostages at the bus stop,Crime,Critical
+armed robbery going on with hostages in the office building,Crime,Critical
+armed robbery going on with hostages near my house,Crime,Critical
+someone has been stabbed and is bleeding near the market,Crime,Critical
+someone has been stabbed and is bleeding at the school,Crime,Critical
+someone has been stabbed and is bleeding on the main road,Crime,Critical
+someone has been stabbed and is bleeding in our street,Crime,Critical
+someone has been stabbed and is bleeding near the hospital,Crime,Critical
+someone has been stabbed and is bleeding at the bus stop,Crime,Critical
+someone has been stabbed and is bleeding in the office building,Crime,Critical
+someone has been stabbed and is bleeding near my house,Crime,Critical
+kidnapping of a child happening now near the market,Crime,Critical
+kidnapping of a child happening now at the school,Crime,Critical
+kidnapping of a child happening now on the main road,Crime,Critical
+kidnapping of a child happening now in our street,Crime,Critical
+kidnapping of a child happening now near the hospital,Crime,Critical
+kidnapping of a child happening now at the bus stop,Crime,Critical
+kidnapping of a child happening now in the office building,Crime,Critical
+kidnapping of a child happening now near my house,Crime,Critical
+thieves breaking into a house near the market,Crime,High
+thieves breaking into a house at the school,Crime,High
+thieves breaking into a house on the main road,Crime,High
+thieves breaking into a house in our street,Crime,High
+thieves breaking into a house near the hospital,Crime,High
+thieves breaking into a house at the bus stop,Crime,High
+thieves breaking into a house in the office building,Crime,High
+thieves breaking into a house near my house,Crime,High
+men broke the window and entered the house near the market,Crime,High
+men broke the window and entered the house at the school,Crime,High
+men broke the window and entered the house on the main road,Crime,High
+men broke the window and entered the house in our street,Crime,High
+men broke the window and entered the house near the hospital,Crime,High
+men broke the window and entered the house at the bus stop,Crime,High
+men broke the window and entered the house in the office building,Crime,High
+men broke the window and entered the house near my house,Crime,High
+a violent fight with sticks and knives near the market,Crime,High
+a violent fight with sticks and knives at the school,Crime,High
+a violent fight with sticks and knives on the main road,Crime,High
+a violent fight with sticks and knives in our street,Crime,High
+a violent fight with sticks and knives near the hospital,Crime,High
+a violent fight with sticks and knives at the bus stop,Crime,High
+a violent fight with sticks and knives in the office building,Crime,High
+a violent fight with sticks and knives near my house,Crime,High
+snatchers took a phone at gunpoint near the market,Crime,High
+snatchers took a phone at gunpoint at the school,Crime,High
+snatchers took a phone at gunpoint on the main road,Crime,High
+snatchers took a phone at gunpoint in our street,Crime,High
+snatchers took a phone at gunpoint near the hospital,Crime,High
+snatchers took a phone at gunpoint at the bus stop,Crime,High
+snatchers took a phone at gunpoint in the office building,Crime,High
+snatchers took a phone at gunpoint near my house,Crime,High
+stranger attacking a woman near the market,Crime,High
+stranger attacking a woman at the school,Crime,High
+stranger attacking a woman on the main road,Crime,High
+stranger attacking a woman in our street,Crime,High
+stranger attacking a woman near the hospital,Crime,High
+stranger attacking a woman at the bus stop,Crime,High
+stranger attacking a woman in the office building,Crime,High
+stranger attacking a woman near my house,Crime,High
+someone stole a car just now near the market,Crime,High
+someone stole a car just now at the school,Crime,High
+someone stole a car just now on the main road,Crime,High
+someone stole a car just now in our street,Crime,High
+someone stole a car just now near the hospital,Crime,High
+someone stole a car just now at the bus stop,Crime,High
+someone stole a car just now in the office building,Crime,High
+someone stole a car just now near my house,Crime,High
+a thief is running away after stealing near the market,Crime,High
+a thief is running away after stealing at the school,Crime,High
+a thief is running away after stealing on the main road,Crime,High
+a thief is running away after stealing in our street,Crime,High
+a thief is running away after stealing near the hospital,Crime,High
+a thief is running away after stealing at the bus stop,Crime,High
+a thief is running away after stealing in the office building,Crime,High
+a thief is running away after stealing near my house,Crime,High
+suspicious person roaming around houses near the market,Crime,Medium
+suspicious person roaming around houses at the school,Crime,Medium
+suspicious person roaming around houses on the main road,Crime,Medium
+suspicious person roaming around houses in our street,Crime,Medium
+suspicious person roaming around houses near the hospital,Crime,Medium
+suspicious person roaming around houses at the bus stop,Crime,Medium
+suspicious person roaming around houses in the office building,Crime,Medium
+suspicious person roaming around houses near my house,Crime,Medium
+motorbike has been stolen near the market,Crime,Medium
+motorbike has been stolen at the school,Crime,Medium
+motorbike has been stolen on the main road,Crime,Medium
+motorbike has been stolen in our street,Crime,Medium
+motorbike has been stolen near the hospital,Crime,Medium
+motorbike has been stolen at the bus stop,Crime,Medium
+motorbike has been stolen in the office building,Crime,Medium
+motorbike has been stolen near my house,Crime,Medium
+someone stole my motorcycle near the market,Crime,Medium
+someone stole my motorcycle at the school,Crime,Medium
+someone stole my motorcycle on the main road,Crime,Medium
+someone stole my motorcycle in our street,Crime,Medium
+someone stole my motorcycle near the hospital,Crime,Medium
+someone stole my motorcycle at the bus stop,Crime,Medium
+someone stole my motorcycle in the office building,Crime,Medium
+someone stole my motorcycle near my house,Crime,Medium
+my bag was stolen yesterday near the market,Crime,Medium
+my bag was stolen yesterday at the school,Crime,Medium
+my bag was stolen yesterday on the main road,Crime,Medium
+my bag was stolen yesterday in our street,Crime,Medium
+my bag was stolen yesterday near the hospital,Crime,Medium
+my bag was stolen yesterday at the bus stop,Crime,Medium
+my bag was stolen yesterday in the office building,Crime,Medium
+my bag was stolen yesterday near my house,Crime,Medium
+loud argument between neighbours near the market,Crime,Medium
+loud argument between neighbours at the school,Crime,Medium
+loud argument between neighbours on the main road,Crime,Medium
+loud argument between neighbours in our street,Crime,Medium
+loud argument between neighbours near the hospital,Crime,Medium
+loud argument between neighbours at the bus stop,Crime,Medium
+loud argument between neighbours in the office building,Crime,Medium
+loud argument between neighbours near my house,Crime,Medium
+shop lock found broken in the morning near the market,Crime,Medium
+shop lock found broken in the morning at the school,Crime,Medium
+shop lock found broken in the morning on the main road,Crime,Medium
+shop lock found broken in the morning in our street,Crime,Medium
+shop lock found broken in the morning near the hospital,Crime,Medium
+shop lock found broken in the morning at the bus stop,Crime,Medium
+shop lock found broken in the morning in the office building,Crime,Medium
+shop lock found broken in the morning near my house,Crime,Medium
+lost wallet need to report near the market,Crime,Low
+lost wallet need to report at the school,Crime,Low
+lost wallet need to report on the main road,Crime,Low
+lost wallet need to report in our street,Crime,Low
+lost wallet need to report near the hospital,Crime,Low
+lost wallet need to report at the bus stop,Crime,Low
+lost wallet need to report in the office building,Crime,Low
+lost wallet need to report near my house,Crime,Low
+noise complaint from a party near the market,Crime,Low
+noise complaint from a party at the school,Crime,Low
+noise complaint from a party on the main road,Crime,Low
+noise complaint from a party in our street,Crime,Low
+noise complaint from a party near the hospital,Crime,Low
+noise complaint from a party at the bus stop,Crime,Low
+noise complaint from a party in the office building,Crime,Low
+noise complaint from a party near my house,Crime,Low
+car parked wrongly at the gate near the market,Crime,Low
+car parked wrongly at the gate at the school,Crime,Low
+car parked wrongly at the gate on the main road,Crime,Low
+car parked wrongly at the gate in our street,Crime,Low
+car parked wrongly at the gate near the hospital,Crime,Low
+car parked wrongly at the gate at the bus stop,Crime,Low
+car parked wrongly at the gate in the office building,Crime,Low
+car parked wrongly at the gate near my house,Crime,Low
+missing documents complaint near the market,Crime,Low
+missing documents complaint at the school,Crime,Low
+missing documents complaint on the main road,Crime,Low
+missing documents complaint in our street,Crime,Low
+missing documents complaint near the hospital,Crime,Low
+missing documents complaint at the bus stop,Crime,Low
+missing documents complaint in the office building,Crime,Low
+missing documents complaint near my house,Crime,Low
